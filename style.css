@@ -388,7 +388,13 @@ h3 { font: 700 26px/1.15 var(--round); margin: 0 0 8px; color: var(--ink); }
 
 /* ---------- Servicios ---------- */
 .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-.service { padding: 24px; }
+.service { padding: 24px; display: flex; flex-direction: column; }
+.service .links { padding-top: 14px; }
+@media (min-width: 961px) {
+    .services .grid { grid-template-columns: repeat(6, 1fr); }
+    .services .service { grid-column: span 2; }
+    .services .service:nth-child(n+4) { grid-column: span 3; }
+}
 .service:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); }
 .s-icon { display: inline-grid; place-items: center; width: 46px; height: 46px; border-radius: 15px; margin-bottom: 14px; }
 .s-icon svg { width: 24px; height: 24px; }
