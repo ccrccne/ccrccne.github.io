@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dulce Antojo, página de ejemplo</title>
+<meta name="description" content="Ejemplo de página web para una pastelería, hecho por ccrccne.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#f7d9dc;color:#5b1a2b;font:500 1.1rem/1.55 Lora,Georgia,serif}
+.w{max-width:1040px;margin:auto;padding:0 24px}
+.aviso{background:#5b1a2b;color:#fff7f0;text-align:center;padding:10px 20px;font-size:.95rem}
+header{padding:28px 0 0;font-style:italic;font-size:1.5rem}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:32px;padding:32px 0 56px}
+h1{font-size:clamp(2.6rem,6.5vw,4.6rem);line-height:1.05;letter-spacing:-.02em;margin-bottom:20px;text-wrap:balance}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin-bottom:24px}
+.hero p{max-width:32ch;margin-bottom:28px}
+.b{display:inline-block;background:#b83e5e;color:#fff;font:700 1.1rem Lora,serif;border:0;border-radius:12px;padding:14px 24px;text-decoration:none;cursor:pointer}
+.b:hover{background:#9c2f4d}
+:focus-visible{outline:3px solid #5b1a2b;outline-offset:3px}
+svg{width:100%;height:auto}
+.menu{background:#fff7f0;padding:56px 0}
+.fila{display:grid;grid-template-columns:1fr auto auto;gap:20px;align-items:center;padding:18px 0;border-top:2px solid #f0c9ce}
+.fila b{display:block;font-size:1.25rem}
+.precio{font-weight:700;font-size:1.25rem}
+.fila button{background:none;border:2px solid #b83e5e;color:#9c2f4d;border-radius:10px;padding:9px 16px;font:700 1rem Lora,serif;cursor:pointer}
+.fila button[aria-pressed=true]{background:#b83e5e;color:#fff}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:48px;padding:56px 24px}
+label{display:block;margin-bottom:16px}
+input{display:block;width:100%;margin-top:4px;padding:12px;border:2px solid #d99aa6;border-radius:10px;background:#fff7f0;color:inherit;font:inherit}
+.msj{background:#fff7f0;border-radius:4px 16px 16px 16px;padding:18px 20px;white-space:pre-line;margin-top:20px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:10px 24px}
+dt{font-weight:700}dd{margin:0}
+footer{background:#5b1a2b;color:#fff7f0;padding:32px 0}
+@media(max-width:720px){.hero,.dos{grid-template-columns:1fr}.hero svg{max-width:300px;margin:auto}.fila{grid-template-columns:1fr auto}.fila button{grid-column:1/-1}}
+</style></head><body>
+<p class="aviso">Página de ejemplo con un negocio inventado.</p>
+<div class="w"><header>Dulce Antojo</header>
+<section class="hero"><div><h1>Tortas hechas para tu día</h1><p>Elige tu torta, dinos la fecha y pasa a retirarla en nuestro local de Manta.</p><a class="b" href="#menu">Ver las tortas</a></div>
+<svg viewBox="140 670 800 600" role="img" aria-label="Torta de dos pisos con velas"><ellipse cx="540" cy="1215" rx="390" ry="42" fill="#eab4be"/><g fill="#fff"><rect x="420" y="745" width="22" height="95" rx="8"/><rect x="475" y="745" width="22" height="95" rx="8"/><rect x="529" y="745" width="22" height="95" rx="8"/><rect x="583" y="745" width="22" height="95" rx="8"/><rect x="638" y="745" width="22" height="95" rx="8"/></g><g fill="#f4a628"><path d="M431 690q24 30 0 50q-24-20 0-50"/><path d="M486 690q24 30 0 50q-24-20 0-50"/><path d="M540 690q24 30 0 50q-24-20 0-50"/><path d="M594 690q24 30 0 50q-24-20 0-50"/><path d="M649 690q24 30 0 50q-24-20 0-50"/></g><rect x="310" y="835" width="460" height="175" rx="26" fill="#fff7f0"/><path d="M310 880V861q0-26 26-26h408q26 0 26 26v19q-38-70-77 0t-77 0-77 0-76 0-76 0-77 0" fill="#b83e5e"/><rect x="215" y="1000" width="650" height="205" rx="30" fill="#b83e5e"/><path d="M215 1050v-20q0-30 30-30h590q30 0 30 30v20q-46 80-93 0t-93 0-93 0-93 0-93 0-92 0-93 0" fill="#fff7f0"/></svg></section></div>
+<section class="menu" id="menu"><div class="w"><h2>Nuestras tortas</h2><div id="lista"></div></div></section>
+<div class="w dos"><section id="pedido"><h2>Haz tu pedido</h2>
+<label>Tu nombre<input id="nombre" autocomplete="name"></label><label>¿Para qué día?<input id="dia" type="date"></label>
+<p>Así llega tu pedido por WhatsApp:</p><div class="msj" id="msj" aria-live="polite"></div></section>
+<section><h2>Visítanos</h2><dl><dt>Lunes a viernes</dt><dd>9h00 a 19h00</dd><dt>Sábado</dt><dd>9h00 a 17h00</dd><dt>Domingo</dt><dd>Cerrado</dd><dt>Dirección</dt><dd>Aquí va la dirección, con un botón que abre el mapa</dd></dl></section></div>
+<footer><div class="w">Dulce Antojo, Manta. Ejemplo hecho por ccrccne.</div></footer>
+<script>
+const T=[["Chocolate con fresas","Para 12 personas",22],["Tres leches","Para 15 personas",25],["Zanahoria con queso crema","Para 10 personas",18],["Vainilla con maracuyá","Para 12 personas",20]];
+const $=i=>document.getElementById(i);let sel=0;
+T.forEach(([n,d,p],i)=>{const f=document.createElement('div');f.className='fila';f.innerHTML=`<div><b>${n}</b>${d}</div><span class="precio">$${p}</span><button type="button">Elegir</button>`;f.lastChild.onclick=()=>{sel=i;pinta();$('pedido').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};$('lista').append(f)});
+function pinta(){document.querySelectorAll('.fila button').forEach((b,i)=>{b.setAttribute('aria-pressed',i===sel);b.textContent=i===sel?'Elegida':'Elegir'});
+const d=$('dia').value;const f=d?new Date(d+'T12:00').toLocaleDateString('es-EC',{weekday:'long',day:'numeric',month:'long'}):'';
+$('msj').textContent=`Hola, soy ${$('nombre').value.trim()||'(tu nombre)'}.\nQuiero una torta de ${T[sel][0].toLowerCase()} ($${T[sel][2]}).\nLa necesito para el ${f||'(día)'}.`}
+$('nombre').oninput=$('dia').oninput=pinta;pinta();
+</script></body></html>
